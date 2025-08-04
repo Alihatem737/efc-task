@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\fcis\\codeforce\\task efc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25D54681-8648-4855-8DAF-EC4517FC5FDB}|task efc\\task efc.csproj|c:\\fcis\\codeforce\\task efc\\task efc\\library context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D54681-8648-4855-8DAF-EC4517FC5FDB}|task efc\\task efc.csproj|solutionrelative:task efc\\library context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D54681-8648-4855-8DAF-EC4517FC5FDB}|task efc\\task efc.csproj|c:\\fcis\\codeforce\\task efc\\task efc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D54681-8648-4855-8DAF-EC4517FC5FDB}|task efc\\task efc.csproj|solutionrelative:task efc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\fcis\\codeforce\\task efc\\library context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:library context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "library context.cs",
+              "DocumentMoniker": "C:\\fcis\\codeforce\\task efc\\task efc\\library context.cs",
+              "RelativeDocumentMoniker": "task efc\\library context.cs",
+              "ToolTip": "C:\\fcis\\codeforce\\task efc\\task efc\\library context.cs",
+              "RelativeToolTip": "task efc\\library context.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwGcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T20:41:25.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "library context.cs",
+              "DocumentMoniker": "C:\\fcis\\codeforce\\task efc\\library context.cs",
+              "RelativeDocumentMoniker": "library context.cs",
+              "ToolTip": "C:\\fcis\\codeforce\\task efc\\library context.cs",
+              "RelativeToolTip": "library context.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAFsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T19:48:27.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\fcis\\codeforce\\task efc\\task efc\\Program.cs",
+              "RelativeDocumentMoniker": "task efc\\Program.cs",
+              "ToolTip": "C:\\fcis\\codeforce\\task efc\\task efc\\Program.cs",
+              "RelativeToolTip": "task efc\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwGoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T19:47:19.213Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
